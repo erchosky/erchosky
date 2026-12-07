@@ -10,7 +10,7 @@ Todo está hecho con vibecoding, no sé hacer un hola mundo en ningún lenguaje 
 
 Estoy estudiando redes y sistemas y me mola el tema de la ciberseguridad, los videojuegos y trastear con cosas. Hay proyectos que uso en mi día a día y otros que hago simplemente por ver hasta dónde puedo llegar.
 
-## Lo último que he montado
+## Classroom
 
 - **[Classroom MCP](https://github.com/erchosky/classroom-mcp)** — Me daba pereza entrar asignatura por asignatura en Classroom, así que me hice un MCP para preguntarle directamente a la IA qué tengo pendiente, qué notas tengo y demás. También puede organizar tareas por temas, leer adjuntos con permiso y detectar cambios. Solo consulta, no entrega ni modifica nada.
 
@@ -44,6 +44,7 @@ Estoy estudiando redes y sistemas y me mola el tema de la ciberseguridad, los vi
 | [choswim](https://github.com/erchosky/choswim) | Para que llevar un registro de natación no sea únicamente apuntar metros y tiempos. Tiene retos, niveles, rankings entre amigos, entrenador con IA e importación de entrenamientos del Apple Watch. |
 | [encuentrox](https://github.com/erchosky/encuentrox) | Un proyecto de directorio para mayores de 18 años con perfiles, búsquedas por zonas, reseñas y panel de moderación. Sigue siendo un MVP, no un servicio terminado. |
 | [escapemate](https://github.com/erchosky/escapemate) | Una app para encontrar gente con la que jugar a Escape from Tarkov y hacer misiones sin ir siempre solo. Puedes buscar grupo, conectar perfiles y coordinar partidas por chat o Discord. |
+| [PokéWorms](https://github.com/erchosky/PokeWorms) | Mi juego de artillería 2D por turnos. Calculas los tiros, eliges arma y cambias de plan según se va rompiendo el terreno. |
 | [ProyectoChoskov](https://github.com/erchosky/ProyectoChoskov) | Mi intento de hacer un juego de extracción en 3D mediante vibecoding. Está hecho en Godot, pensado para móvil, para un jugador y sin conexión. De momento es un prototipo. |
 | [senda-de-spira](https://github.com/erchosky/senda-de-spira) | Una guía para hacer una partida de museo de Final Fantasy X sin dejarte nada por el camino. Tiene tareas por zonas, colecciones, capturas, avisos de cosas perdibles y un registro de tu progreso. |
 | [pokopia-companion](https://github.com/erchosky/pokopia-companion) | Una especie de compañero de partida para Pokémon Pokopia. Puedes consultar Pokémon, recetas, objetos, pueblos y demás, con buscador y seguimiento del progreso. |
@@ -60,6 +61,6 @@ Estoy estudiando redes y sistemas y me mola el tema de la ciberseguridad, los vi
 
 ## Cómo orientarte
 
-Si te interesa algo, entra en su repositorio. Ahí intento dejar explicado qué hace, cómo arrancarlo y en qué punto está. Que esté subido a GitHub no significa que esté terminado ni que tenga un instalador listo.
+He agrupado todo por lo que puedes hacer con cada proyecto. Dentro de cada repo dejo la versión, el arranque y las cosas que todavía estoy comprobando. Cuando hay modo demo, también explico cómo entrar con datos de ejemplo.
 
 Puedes ver el catálogo completo en [mis repositorios](https://github.com/erchosky?tab=repositories).

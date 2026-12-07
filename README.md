@@ -6,7 +6,13 @@
 
 Mi basurero personal de mis proyectos de aplicaciones, juegos etc. Necesito algo y lo hago, construir algo que pueda usar gastando agua del rio nilo.
 
-Todo esta realizado por vibecoding, no se hacer un hola mundo en ningun lenguaje y no me averguenzo. HOLA CODEX!.
+Todo está hecho con vibecoding. No sé hacer un «hola mundo» en ningún lenguaje y no me avergüenzo. ¡HOLA CODEX!
+
+Aquí hay de todo: herramientas que necesito para el día a día, juegos que me apetece hacer y proyectos para aprender redes y ciberseguridad. Algunas cosas están más avanzadas que otras.
+
+## Lo último que he montado
+
+- **[Classroom MCP](https://github.com/erchosky/classroom-mcp)** — Me hice un MCP para preguntarle a la IA qué tengo pendiente en clase, qué notas me han puesto y qué avisos hay, sin entrar asignatura por asignatura. Solo lectura, cada uno con su propia cuenta de Google.
 
 ## Ciberseguridad y redes
 

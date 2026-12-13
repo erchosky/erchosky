@@ -4,63 +4,84 @@
 
 # Hola, soy Chosky 👋
 
-Mi basurero personal de aplicaciones, juegos y cosas que se me van ocurriendo. Básicamente si necesito algo y no encuentro nada que me convenza, me lo hago yo gastando agua del río Nilo.
+Mi basurero personal de aplicaciones, juegos y cosas que se me van ocurriendo. Básicamente, si necesito algo y no encuentro nada que me convenza, me lo hago yo gastando agua del río Nilo.
 
 Todo está hecho con vibecoding, no sé hacer un hola mundo en ningún lenguaje y no me avergüenzo. ¡HOLA CODEX!
 
-Estoy estudiando redes y sistemas y me mola el tema de la ciberseguridad, los videojuegos y trastear con cosas. Hay proyectos que uso en mi día a día y otros que hago simplemente por ver hasta dónde puedo llegar.
+Estoy estudiando redes y sistemas, me mola la ciberseguridad, los videojuegos y trastear con cualquier cosa que tenga un mínimo de sentido (y con otras que no). Hay proyectos que uso en mi día a día y otros que hago simplemente por ver hasta dónde puedo llegar.
 
-## Classroom
+## Lo último que he estado haciendo
 
-- **[Classroom MCP](https://github.com/erchosky/classroom-mcp)** — Me daba pereza entrar asignatura por asignatura en Classroom, así que me hice un MCP para preguntarle directamente a la IA qué tengo pendiente, qué notas tengo y demás. También puede organizar tareas por temas, leer adjuntos con permiso y detectar cambios. Solo consulta, no entrega ni modifica nada.
+| Proyecto | De qué va |
+| --- | --- |
+| [**ChosToken**](https://github.com/erchosky/ChosToken) · [Descargar v1.0](https://github.com/erchosky/ChosToken/releases/tag/v1.0) | Estaba hasta las narices de mirar cuánto me quedaba de Codex, Claude Code y Gemini por separado. Me hice una app para ver los límites, cuándo se reinician, los tokens que gasto y en qué proyectos se me van. También calcula lo que costaría ese consumo por API (no es lo que pago de suscripción). Para Mac y Windows, aunque la versión de Windows todavía está pendiente de probar en un equipo real. |
+| [**PokéWorms**](https://github.com/erchosky/PokeWorms) | ¿Qué pasa si mezclas Worms con Pokémon? Pues esto. Un juego por turnos con 42 personajes, terreno que se rompe, tipos elementales, clima, evoluciones, partidas contra la máquina y multijugador online. |
+| [**Marea de Chatarra**](https://github.com/erchosky/marea-de-chatarra) | Quería hacer un juego de extracción con patos desde el navegador. Entras a un puerto, buscas loot, gestionas tu inventario y decides si te compensa seguir o volver al refugio. Tiene mercado, encargos y equipamiento. Sigue en desarrollo con Three.js. |
+| [**Dino Crisis 2**](https://github.com/erchosky/dino-crisis-2) | Me he metido en el fregado de intentar reconstruir el código de Dino Crisis 2 de PS1 para algún día llevarlo a plataformas actuales. Estoy trabajando con la versión PAL, descompilación y recompilación en C. Todavía no es un port jugable y necesitas tu propia copia del juego. |
+
+**Por aquí está todo lo demás:** [IA y estudios](#ia-y-estudios) · [Ciberseguridad y redes](#ciberseguridad-y-redes) · [Herramientas para Mac y escritorio](#herramientas-para-mac-y-escritorio) · [Juegos y guías](#juegos-y-guías) · [Aplicaciones](#aplicaciones) · [Web, gestión y streaming](#web-gestión-y-streaming).
+
+## IA y estudios
+
+| Proyecto | De qué va |
+| --- | --- |
+| [Classroom MCP](https://github.com/erchosky/classroom-mcp) | Me daba una pereza increíble entrar asignatura por asignatura en Classroom. Con este MCP le puedo preguntar directamente a la IA qué tareas tengo pendientes, qué notas tengo y demás. Solo consulta los datos, no entrega trabajos ni modifica nada. |
+| [ChosToken](https://github.com/erchosky/ChosToken) | Para controlar el consumo de las IA que uso haciendo todos estos proyectos. Cuotas, tokens, cuentas y estimaciones de dinero desde el mismo panel. |
 
 ## Ciberseguridad y redes
 
-| Proyecto | Qué puedes encontrar |
+| Proyecto | De qué va |
 | --- | --- |
-| [ChosProxy](https://github.com/erchosky/ChosProxy) | Me hice mi propio proxy para ver qué pasa por detrás cuando navego por una web. Puedes interceptar peticiones, ver las cabeceras, modificar cosas y volver a enviarlas en tus propios laboratorios. |
-| [Ultima-Gota](https://github.com/erchosky/Ultima-Gota) | Un juego para aprender ciberseguridad desde cero. Trabajas en una tienda de zumos ficticia y te van llegando casos que tienes que investigar con el navegador, la terminal y herramientas de red. |
-| [choskolabs](https://github.com/erchosky/choskolabs) | Labs de ciberseguridad desde el navegador, sin tener que montar Kali ni máquinas virtuales. Haces los retos y después te explica qué acabas de hacer, por qué funcionó y cómo se arreglaría. |
-| [cybersword](https://github.com/erchosky/cybersword) | Una herramienta de terminal para cuando te llega un correo, enlace o archivo que no te cuadra. Reúne distintas comprobaciones de seguridad y reputación y te permite sacar informes. |
-| [chodiag](https://github.com/erchosky/chodiag) | Para cuando un PC con Windows empieza a hacer cosas raras y no sabes de dónde viene el problema. Revisa hardware, red, estabilidad y eventos y te prepara un informe sin tocar la configuración. |
-| [osi-quest](https://github.com/erchosky/osi-quest) | Me hice una webapp para entender las siete capas del modelo OSI sin estudiarlas todas de memoria. Tiene lecciones, juegos, retos y una historia en la que vas montando tu propia red de casa. |
+| [ChosProxy](https://github.com/erchosky/ChosProxy) | Me hice mi propio proxy para cotillear qué pasa por detrás cuando navego por una web. Puedes ver peticiones, cabeceras, modificar cosas y reenviarlas en tus propios laboratorios. |
+| [choskolabs](https://github.com/erchosky/choskolabs) | Labs de ciberseguridad para practicar directamente desde el navegador sin tener que montar Kali ni una máquina virtual. Lo que me interesa es que después del reto entiendas qué has hecho y cómo se arreglaría. |
+| [cybersword](https://github.com/erchosky/cybersword) | Para cuando te llega un enlace, correo o archivo que huele raro. Una herramienta de terminal que junta distintas comprobaciones de seguridad y reputación y te saca un informe. |
+| [chodiag](https://github.com/erchosky/chodiag) | Cuando Windows empieza a hacer cosas raras y no sabes ni por dónde empezar. Revisa hardware, red, estabilidad y eventos y te prepara un informe sin cambiar la configuración del PC. |
+| [osi-quest](https://github.com/erchosky/osi-quest) | Me hice una webapp para entender las siete capas del modelo OSI sin tener que aprenderme todo de memoria. Tiene lecciones, minijuegos, retos y una historia en la que vas montando una red. |
+| [Última Gota](https://github.com/erchosky/Ultima-Gota) | Un juego de ciberseguridad para aprender desde cero. Trabajas en una tienda de zumos ficticia y te van llegando casos que tienes que investigar con el navegador, la terminal y herramientas de red. |
 
-## Herramientas para Mac
+## Herramientas para Mac y escritorio
 
-| Proyecto | Qué puedes encontrar |
+| Proyecto | De qué va |
 | --- | --- |
-| [ActuchosMac](https://github.com/erchosky/ActuchosMac) | Para no tener que ir aplicación por aplicación mirando si hay actualizaciones en el Mac. Puedes revisar las apps, paquetes y herramientas que tienes pendientes, elegir cuáles actualizar y comprobar el resultado. |
-| [brisa](https://github.com/erchosky/brisa) | Para descubrir dónde se han ido todos esos gigas del Mac entre cachés, proyectos y demás. Tiene app, barra de menús, terminal y un MCP de solo lectura para consultar el espacio antes de limpiar. |
-| [ChoskyCare](https://github.com/erchosky/ChoskyCare) | Otra de mis herramientas para el Mac. Sirve para revisar el almacenamiento, encontrar archivos grandes y gestionar las aplicaciones y los restos que dejan, sin borrar cosas automáticamente. |
-| [ChosConvert](https://github.com/erchosky/ChosConvert) | Para convertir fotos, vídeos o audio sin tener que subir tus archivos a una web random. También puedes comprimirlos, quitar metadatos y preparar varios a la vez sin tocar los originales. |
-| [keyboardclean](https://github.com/erchosky/keyboardclean) | Para limpiar el teclado y el trackpad del Mac sin pulsar 40 cosas sin querer. Activas el modo limpieza, tienes un temporizador y varias maneras de recuperar el control. |
-| [Chosky-Worklog](https://github.com/erchosky/Chosky-Worklog) | Para llevar un registro de cuánto tiempo estoy trabajando y en qué. Organiza la actividad por sesiones, con informes y una línea temporal, todo guardado en local. |
+| [ActuchosMac](https://github.com/erchosky/ActuchosMac) | Para no ir una por una mirando si las aplicaciones del Mac tienen actualizaciones. Ves lo que tienes pendiente, eliges qué actualizar y compruebas si ha ido bien. |
+| [brisa](https://github.com/erchosky/brisa) | ¿Dónde narices se han ido todos los gigas del Mac? Para encontrar cachés, proyectos y cosas que ocupan espacio. Tiene app, barra de menús, terminal y un MCP de solo lectura. |
+| [ChoskyCare](https://github.com/erchosky/ChoskyCare) | Otra herramienta para tener un poco más controlado el Mac. Busca archivos grandes, revisa aplicaciones y los restos que dejan. No se pone a borrar cosas por su cuenta. |
+| [ChosConvert](https://github.com/erchosky/ChosConvert) | Me daba pereza tener que subir una foto o un vídeo a una web random cada vez que quería convertir algo. Convierte, comprime y quita metadatos en local, sin tocar los originales. |
+| [keyboardclean](https://github.com/erchosky/keyboardclean) | Una tontería que viene de lujo: limpiar el teclado y el trackpad sin acabar abriendo 40 ventanas. Tiene modo limpieza, temporizador y varias formas de recuperar el control. |
+| [Chosky-Worklog](https://github.com/erchosky/Chosky-Worklog) | Para ver cuánto tiempo le echo a cada cosa y en qué se me va el día. Registra sesiones de trabajo, tiene informes y guarda los datos en local. |
 
-## Aplicaciones, juegos y guías
+## Juegos y guías
 
-| Proyecto | Qué puedes encontrar |
+| Proyecto | De qué va |
 | --- | --- |
-| [carnia](https://github.com/erchosky/carnia) | Una app para estudiar el teórico del carnet pero llevándolo al terreno de los videojuegos. Tiene preguntas explicadas, duelos 1v1, retos diarios y repaso de las preguntas que fallas. |
-| [choswim](https://github.com/erchosky/choswim) | Para que llevar un registro de natación no sea únicamente apuntar metros y tiempos. Tiene retos, niveles, rankings entre amigos, entrenador con IA e importación de entrenamientos del Apple Watch. |
-| [encuentrox](https://github.com/erchosky/encuentrox) | Un proyecto de directorio para mayores de 18 años con perfiles, búsquedas por zonas, reseñas y panel de moderación. Sigue siendo un MVP, no un servicio terminado. |
-| [escapemate](https://github.com/erchosky/escapemate) | Una app para encontrar gente con la que jugar a Escape from Tarkov y hacer misiones sin ir siempre solo. Puedes buscar grupo, conectar perfiles y coordinar partidas por chat o Discord. |
-| [PokéWorms](https://github.com/erchosky/PokeWorms) | Mi juego de artillería 2D por turnos. Calculas los tiros, eliges arma y cambias de plan según se va rompiendo el terreno. |
-| [ProyectoChoskov](https://github.com/erchosky/ProyectoChoskov) | Mi intento de hacer un juego de extracción en 3D mediante vibecoding. Está hecho en Godot, pensado para móvil, para un jugador y sin conexión. De momento es un prototipo. |
-| [senda-de-spira](https://github.com/erchosky/senda-de-spira) | Una guía para hacer una partida de museo de Final Fantasy X sin dejarte nada por el camino. Tiene tareas por zonas, colecciones, capturas, avisos de cosas perdibles y un registro de tu progreso. |
-| [pokopia-companion](https://github.com/erchosky/pokopia-companion) | Una especie de compañero de partida para Pokémon Pokopia. Puedes consultar Pokémon, recetas, objetos, pueblos y demás, con buscador y seguimiento del progreso. |
+| [PokéWorms](https://github.com/erchosky/PokeWorms) | Mi mezcla de Worms y Pokémon. Tiros por turnos, terreno destructible, personajes con tipos elementales y partidas online. |
+| [Marea de Chatarra](https://github.com/erchosky/marea-de-chatarra) | Un juego de extracción con patos, loot, refugio y mercado que estoy haciendo para el navegador. |
+| [Dino Crisis 2](https://github.com/erchosky/dino-crisis-2) | Intentando reconstruir el juego original de PlayStation en C. La idea es poder llevarlo algún día a plataformas modernas, pero todavía queda trabajo. No incluye el juego original. |
+| [ProyectoChoskov](https://github.com/erchosky/ProyectoChoskov) | Mi intento de hacer un juego de extracción en 3D con Godot y vibecoding, pensado para móvil y para jugar solo sin conexión. De momento es un prototipo. |
+| [escapemate](https://github.com/erchosky/escapemate) | Para encontrar gente con la que jugar al Tarkov, hacer misiones y no ir siempre solo. Puedes buscar grupo y coordinar las partidas por chat o Discord. |
+| [senda-de-spira](https://github.com/erchosky/senda-de-spira) | Una guía para hacer una partida de museo de Final Fantasy X sin dejarte nada por el camino. Tareas por zonas, colecciones y avisos de cosas que puedes perderte. |
+| [pokopia-companion](https://github.com/erchosky/pokopia-companion) | Una especie de compañero de partida para Pokémon Pokopia. Para buscar Pokémon, recetas, objetos, pueblos y llevar un registro de lo que ya tienes hecho. |
 
-## Gestión, web y streaming
+## Aplicaciones
 
-| Proyecto | Qué puedes encontrar |
+| Proyecto | De qué va |
 | --- | --- |
-| [anotador-pagos](https://github.com/erchosky/anotador-pagos) | Para llevar las cuentas de los trabajos sin acabar con notas por todos lados. Registra semanas, pagos y gastos, genera informes y permite al cliente revisar y firmar los registros. |
-| [vip-guard-tienda](https://github.com/erchosky/vip-guard-tienda) | Un bot y un panel para gestionar un canal VIP y una tienda en Telegram. Controla accesos, renovaciones, avisos y productos, mientras los pagos se registran manualmente. |
-| [webapp-telegram-nina](https://github.com/erchosky/webapp-telegram-nina) | Una webapp dentro de Telegram con catálogo y panel de administración. Está dividida en módulos para gestionar el bot, los accesos VIP y el contenido desde un mismo proyecto. |
-| [Alfonso-Bravo-Web](https://github.com/erchosky/Alfonso-Bravo-Web) | Una web con un asistente de preguntas frecuentes que aparece como una mascota animada. Los textos y las preguntas están separados del diseño para poder cambiar cosas sin tocar toda la web. |
-| [irl-stream-platform](https://github.com/erchosky/irl-stream-platform) | Un proyecto para mandar la señal de una GoPro a un VPS y recogerla en OBS para hacer IRL. La primera fase está hecha con MediaMTX y Docker, pero falta probarla con el equipo real. |
+| [carnia](https://github.com/erchosky/carnia) | Estudiar el teórico del carnet haciendo algo más que tests uno detrás de otro. Preguntas explicadas, duelos 1v1, retos diarios y repaso de lo que vas fallando. |
+| [choswim](https://github.com/erchosky/choswim) | Para que nadar no sea solo apuntar metros y tiempos. Le metí retos, niveles, rankings entre amigos, entrenador con IA e importación de entrenamientos del Apple Watch. |
+| [encuentrox](https://github.com/erchosky/encuentrox) | Un experimento de directorio para mayores de 18 años con perfiles, filtros por zonas, reseñas y moderación. Es un MVP, no un servicio terminado. |
 
-## Cómo orientarte
+## Web, gestión y streaming
 
-He agrupado todo por lo que puedes hacer con cada proyecto. Dentro de cada repo dejo la versión, el arranque y las cosas que todavía estoy comprobando. Cuando hay modo demo, también explico cómo entrar con datos de ejemplo.
+| Proyecto | De qué va |
+| --- | --- |
+| [anotador-pagos](https://github.com/erchosky/anotador-pagos) | Para no acabar con las cuentas de los trabajos repartidas por 20 sitios. Registra semanas, pagos y gastos, genera informes y permite al cliente revisar y firmar los registros. |
+| [vip-guard-tienda](https://github.com/erchosky/vip-guard-tienda) | Un bot y un panel para gestionar un canal VIP y una tienda en Telegram. Controla accesos, renovaciones, avisos y productos. Los pagos se apuntan manualmente. |
+| [Webapp para Telegram](https://github.com/erchosky/webapp-telegram-nina) | Una webapp dentro de Telegram para tener el catálogo, el bot, los accesos VIP y la administración de contenido en el mismo sitio. |
+| [Web con asistente](https://github.com/erchosky/Alfonso-Bravo-Web) | Una web con una mascota animada que responde preguntas frecuentes. La idea es poder cambiar las preguntas y los textos sin tener que tocar todo el diseño. |
+| [irl-stream-platform](https://github.com/erchosky/irl-stream-platform) | Quería mandar la señal de una GoPro a un VPS y recogerla en OBS para hacer IRL. La primera fase está hecha con MediaMTX y Docker, aunque todavía falta probarla con el equipo real. |
 
-Puedes ver el catálogo completo en [mis repositorios](https://github.com/erchosky?tab=repositories).
+---
+
+No todos los proyectos están igual de avanzados. Algunos los uso, otros están a medias y otros son experimentos para aprender y ver qué se puede hacer con las IA. En cada repositorio dejo cómo arrancarlo, las pruebas que he hecho y lo que queda por mejorar.
+
+[Ver todos mis repositorios](https://github.com/erchosky?tab=repositories)

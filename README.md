@@ -14,6 +14,7 @@ Estoy estudiando redes y sistemas, me mola la ciberseguridad, los videojuegos y 
 
 | Proyecto | De qué va |
 | --- | --- |
+| [**Squad Arena**](https://github.com/erchosky/squad-arena-web) | Me he vuelto a meter en otro fregado: un juego de escuadrones en 3D para el navegador, hecho con Three.js. Eliges tu equipo, te metes en distintos mapas y te pegas contra otros escuadrones controlados por la máquina. Se puede jugar con teclado o con los controles táctiles del móvil. De momento las partidas son locales y para arrancar la edición pública hacen falta los recursos compatibles de tu propia copia. |
 | [**ChosToken**](https://github.com/erchosky/ChosToken) · [Descargar v1.0](https://github.com/erchosky/ChosToken/releases/tag/v1.0) | Estaba hasta las narices de mirar cuánto me quedaba de Codex, Claude Code y Gemini por separado. Me hice una app para ver los límites, cuándo se reinician, los tokens que gasto y en qué proyectos se me van. También calcula lo que costaría ese consumo por API (no es lo que pago de suscripción). Para Mac y Windows, aunque la versión de Windows todavía está pendiente de probar en un equipo real. |
 | [**PokéWorms**](https://github.com/erchosky/PokeWorms) | ¿Qué pasa si mezclas Worms con Pokémon? Pues esto. Un juego por turnos con 42 personajes, terreno que se rompe, tipos elementales, clima, evoluciones, partidas contra la máquina y multijugador online. |
 | [**Marea de Chatarra**](https://github.com/erchosky/marea-de-chatarra) | Quería hacer un juego de extracción con patos desde el navegador. Entras a un puerto, buscas loot, gestionas tu inventario y decides si te compensa seguir o volver al refugio. Tiene mercado, encargos y equipamiento. Sigue en desarrollo con Three.js. |
@@ -54,6 +55,7 @@ Estoy estudiando redes y sistemas, me mola la ciberseguridad, los videojuegos y 
 
 | Proyecto | De qué va |
 | --- | --- |
+| [Squad Arena](https://github.com/erchosky/squad-arena-web) | Otro experimento con Three.js. Un juego de escuadrones en 3D, con varios mapas, partidas contra bots y controles para PC y móvil. Es un proyecto de fans que sigue en desarrollo. |
 | [PokéWorms](https://github.com/erchosky/PokeWorms) | Mi mezcla de Worms y Pokémon. Tiros por turnos, terreno destructible, personajes con tipos elementales y partidas online. |
 | [Marea de Chatarra](https://github.com/erchosky/marea-de-chatarra) | Un juego de extracción con patos, loot, refugio y mercado que estoy haciendo para el navegador. |
 | [Dino Crisis 2](https://github.com/erchosky/dino-crisis-2) | Intentando reconstruir el juego original de PlayStation en C. La idea es poder llevarlo algún día a plataformas modernas, pero todavía queda trabajo. No incluye el juego original. |

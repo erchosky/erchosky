@@ -4,7 +4,7 @@
 
 # Hola, soy Chosky 👋
 
-Bienvenido a mi maldito basurero vibecodeado. Aquí voy subiendo aplicaciones, juegos, herramientas y todas las fumadas que se me van ocurriendo. Básicamente, si necesito algo, busco por ahí y no encuentro nada que me convenza, me lío a hacérmelo yo. Y de paso me fundo otro poquito de agua del río Nilo.
+Bienvenido a los siete pecados capitales del Vibecoding. Aquí voy subiendo aplicaciones, juegos, herramientas y todas las fumadas que se me van ocurriendo. Básicamente, si necesito algo, busco por ahí y no encuentro nada que me convenza, me lío a hacérmelo yo. Y de paso me fundo otro poquito de agua del río Nilo.
 
 Todo esto está hecho con **vibecoding**. No sé hacer ni un hola mundo en ningún lenguaje y no me avergüenzo de decirlo. Entre Codex, el tito Claude y Antigravity voy tirando: se me ocurre una idea, intento hacerla, la pruebo, encuentro cuarenta cosas que no van y vuelta a empezar. ¡HOLA CODEX!
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/chosky-header.svg" alt="Chosky · aplicaciones, juegos y aprendizaje" width="100%">
+  <img src="./assets/chosky-header.webp" alt="Chosky · mi maldito basurero vibecodeado" width="100%">
 </p>
 
 # Hola, soy Chosky 👋

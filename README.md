@@ -4,11 +4,13 @@
 
 # Hola, soy Chosky 👋
 
-Mi basurero personal de aplicaciones, juegos y cosas que se me van ocurriendo. Básicamente, si necesito algo y no encuentro nada que me convenza, me lo hago yo gastando agua del río Nilo.
+Bienvenido a mi maldito basurero vibecodeado. Aquí voy subiendo aplicaciones, juegos, herramientas y todas las fumadas que se me van ocurriendo. Básicamente, si necesito algo, busco por ahí y no encuentro nada que me convenza, me lío a hacérmelo yo. Y de paso me fundo otro poquito de agua del río Nilo.
 
-Todo está hecho con vibecoding, no sé hacer un hola mundo en ningún lenguaje y no me avergüenzo. ¡HOLA CODEX!
+Todo esto está hecho con **vibecoding**. No sé hacer ni un hola mundo en ningún lenguaje y no me avergüenzo de decirlo. Entre Codex, el tito Claude y Antigravity voy tirando: se me ocurre una idea, intento hacerla, la pruebo, encuentro cuarenta cosas que no van y vuelta a empezar. ¡HOLA CODEX!
 
-Estoy estudiando redes y sistemas, me mola la ciberseguridad, los videojuegos y trastear con cualquier cosa que tenga un mínimo de sentido (y con otras que no). Hay proyectos que uso en mi día a día y otros que hago simplemente por ver hasta dónde puedo llegar.
+Ahora mismo estoy estudiando redes y sistemas (SMR). Me mola la ciberseguridad, los videojuegos, el streaming y trastear con cualquier cacharro o software que caiga en mis manos. Hay herramientas que me hago para facilitarme la vida, juegos que me gustaría jugar con los colegas y proyectos que no tienen más explicación que un «¿y si intento hacer esto también?».
+
+No pretendo venderos que soy programador ni que todo lo que hay aquí está acabado. Lo que me mola es aprender, ver hasta dónde puedo llegar con las IA y hacer cosas que hace unos años ni me habría planteado intentar.
 
 ## Lo último que he estado haciendo
 
